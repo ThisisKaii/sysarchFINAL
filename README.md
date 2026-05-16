@@ -5,6 +5,7 @@
 A Python-based REST API for managing company employee data, built with **FastAPI**.
 
 Server runs at : 'http://localhost:8000'
+
 Interactive docs at : 'http://localhost:8000/docs'
 
 ---
@@ -25,7 +26,18 @@ Interactive docs at : 'http://localhost:8000/docs'
 # Members
 
 Amamence, Marjun
+
 Asingua, Joshua
+
 Bentillo, Russell
+
 Capuyan, Jan David
+
 Dela Pena, Roland James
+
+---
+
+# Github link
+
+[Visit Github](https://github.com/ThisisKaii/sysarchFINAL)
+
